@@ -1,6 +1,6 @@
 const { Model, DataTypes } = require('sequelize');
 
-class Users extends Model {
+class users extends Model {
     static init(sequelize) {
         super.init(
             {
